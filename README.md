@@ -19,7 +19,7 @@
 
 ---
 
-### `01 // WHOAMI`
+### `WHOAMI`
 
 - **Operator:** `0xNullPacket`
 - **Location:** Turkey
@@ -29,7 +29,7 @@
 
 ---
 
-### `02 // ACTIVE_PROJECTS`
+### `ACTIVE_PROJECTS`
 
 | PROJECT | PLATFORM | ENGINE & ARCHITECTURE | STATUS |
 | :--- | :---: | :--- | :---: |
@@ -38,7 +38,7 @@
 
 ---
 
-### `03 // TECH_STACK`
+### `TECH_STACK`
 
 <div align="center">
 
@@ -63,7 +63,7 @@
 
 ---
 
-### `04 // LIVE_TELEMETRY`
+### `LIVE_TELEMETRY`
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=0xNullPacket&show_icons=true&hide_border=false&bg_color=0D0D0F&title_color=FF6F00&icon_color=FF6F00&text_color=FFFFFF&border_color=27272A" alt="GitHub Stats" />
