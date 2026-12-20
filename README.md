@@ -1,73 +1,87 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050507,50:0D0D0F,100:FF6F00&height=200&section=header&text=0xNullPacket&fontSize=64&fontColor=FFFFFF&fontAlignY=45&animation=twinkling&desc=%E2%9A%A1%20Android%20Reverse%20Engineering%20%7C%20Rootless%20DPI%20Bypass%20%7C%20Network%20Security%20%E2%9A%A1&descAlignY=72&descSize=16&descColor=FF6F00" width="100%" />
+<svg width="100%" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#09090B"/>
+      <stop offset="50%" stop-color="#0D0D0F"/>
+      <stop offset="100%" stop-color="#141115"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(920 150) rotate(90) scale(240 400)">
+      <stop offset="0%" stop-color="#FF6F00" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FF6F00" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF6F00" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FF6F00" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FF6F00" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
 
-<br/>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#glow)"/>
+  <rect x="1" y="1" width="1198" height="298" rx="17" stroke="#27272A" stroke-width="2"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2500&pause=800&color=FF6F00&background=0D0D0F&center=true&vCenter=true&width=680&height=42&lines=root%400xNullPacket%3A~%24+.%2Finit_dpi_bypass.sh+--mode%3Drootless;TLS+Client+Hello+SNI+Fragmentation+Engine+%5BONLINE%5D;Smali+%7C+IL2CPP+%7C+Android+VpnService+%7C+Local+Proxy;Mobile-First+Pipeline%3A+Termux+%2B+GitHub+Actions" alt="Terminal" />
+  <g stroke="#FF6F00" stroke-opacity="0.08" stroke-width="1">
+    <line x1="0" y1="210" x2="1200" y2="210"/>
+    <line x1="0" y1="248" x2="1200" y2="248"/>
+    <line x1="0" y1="280" x2="1200" y2="280"/>
+    <line x1="150" y1="300" x2="420" y2="170"/>
+    <line x1="400" y1="300" x2="540" y2="170"/>
+    <line x1="650" y1="300" x2="660" y2="170"/>
+    <line x1="900" y1="300" x2="780" y2="170"/>
+    <line x1="1150" y1="300" x2="900" y2="170"/>
+  </g>
 
-<br/>
+  <g stroke="#FF6F00" stroke-width="2" stroke-opacity="0.55">
+    <polygon points="940,60 1030,110 1030,190 940,240 850,190 850,110" fill="#FF6F00" fill-opacity="0.05"/>
+    <polygon points="940,95 998,128 998,172 940,205 882,172 882,128" fill="#0D0D0F" stroke-opacity="0.8"/>
+    <line x1="940" y1="60" x2="940" y2="95"/>
+    <line x1="1030" y1="110" x2="998" y2="128"/>
+    <line x1="1030" y1="190" x2="998" y2="172"/>
+    <line x1="940" y1="240" x2="940" y2="205"/>
+    <line x1="850" y1="190" x2="882" y2="172"/>
+    <line x1="850" y1="110" x2="882" y2="128"/>
+  </g>
+  <text x="940" y="158" text-anchor="middle" fill="#FF6F00" font-family="monospace" font-size="26" font-weight="700">0x</text>
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=0xNullPacket&label=SYSTEM+VIEWS&color=FF6F00&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/STATUS-ONLINE-00E676?style=for-the-badge&labelColor=0D0D0F" />
-  <img src="https://img.shields.io/badge/ARCH-ROOTLESS-FF6F00?style=for-the-badge&labelColor=0D0D0F" />
-</p>
+  <text x="72" y="132" fill="#FFFFFF" font-family="monospace" font-size="62" font-weight="800" letter-spacing="-1">0xNullPacket</text>
+  <text x="76" y="176" fill="#FF6F00" font-family="sans-serif" font-size="19" font-weight="600" letter-spacing="2">REVERSE ENGINEERING  •  NETWORKING  •  OPEN SOURCE</text>
+  <text x="76" y="216" fill="#A1A1AA" font-family="monospace" font-size="15">Rootless Android DPI Bypass &amp; Local-First Utilities</text>
+
+  <rect x="60" y="297" width="1080" height="3" fill="url(#accent)"/>
+</svg>
 
 </div>
 
----
+<br/>
 
-### `01 // SYSTEM_OVERVIEW`
-operator   : "0xNullPacket"
-location   : "Turkey"
-environment: "Mobile-First (Termux • MT Manager • Git • GitHub Actions)"
-mission    : "Lightweight, Ad-Free, Open-Source Network & Reverse Engineering Tools"
-active_op  : "OpenDPI (Android) → OpenDPI Desktop (Windows)"
+### Overview
 
----
+Independent developer focused on **rootless Android networking**, **DPI bypass engines**, and **application reverse engineering**.  
+Everything is built and shipped directly from a **mobile-first pipeline** (`Termux` · `MT Manager` · `GitHub Actions`).
 
-### `02 // ACTIVE_ARSENAL`
-<div align="center">
+<br/>
 
-| MODULE | TARGET | CORE ENGINE | STATE |
+### Projects
+
+| Project | Platform | Description | Status |
 | :--- | :---: | :--- | :---: |
-| **[`OpenDPI`](https://github.com/0xNullPacket/OpenDPI)** | `Android` | `VpnService` Local Proxy + TLS SNI Fragmentation (`127.0.0.1:10808`) | ![Active](https://img.shields.io/badge/ACTIVE-FF6F00?style=flat-square&labelColor=0D0D0F) |
-| **`OpenDPI Desktop`** | `Windows` | Low-Latency Packet Fragmentation + Dark Control Panel | ![Building](https://img.shields.io/badge/NEXT_STAGE-333338?style=flat-square&labelColor=0D0D0F) |
-
-</div>
-
----
-
-### `03 // TECH_MATRIX`
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=java,py,js,html,css,firebase,linux,git,githubactions,androidstudio&theme=dark&perline=10" />
-</div>
-
----
-
-### `04 // LIVE_TELEMETRY`
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=0xNullPacket&show_icons=true&hide_border=false&bg_color=0D0D0F&title_color=FF6F00&icon_color=FF6F00&text_color=FFFFFF&border_color=FF6F00" />
-  &nbsp;
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xNullPacket&layout=compact&hide_border=false&bg_color=0D0D0F&title_color=FF6F00&text_color=FFFFFF&border_color=27272A" />
-</div>
+| **[OpenDPI](https://github.com/0xNullPacket/OpenDPI)** | Android | Rootless DPI bypass tool powered by `VpnService` local proxy and TLS Client Hello SNI fragmentation. | Active |
+| **OpenDPI Desktop** | Windows | Low-latency desktop counterpart with packet fragmentation and minimal dark UI. | Planned |
 
 <br/>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=0xNullPacket&bg_color=0D0D0F&color=FF6F00&line=FF6F00&point=FFFFFF&area=true&area_color=FF6F00&hide_border=false&border_color=27272A" width="98%" />
-</div>
+### Technical Stack
+
+- **Languages:** `Java` · `Python` · `JavaScript` · `HTML5` · `CSS3`
+- **Reverse Engineering & Mobile:** `Android SDK` · `Smali` · `IL2CPP` · `Termux` · `MT Manager`
+- **Workflow & Backend:** `Git` · `GitHub Actions` · `Firebase`
 
 <br/>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=0xNullPacket&hide_border=false&background=0D0D0F&border=27272A&stroke=FF6F00&ring=FF6F00&fire=FF6F00&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF6F00&sideLabels=E0E0E0&dates=9E9E9E" />
-</div>
-
 ---
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6F00,100:0D0D0F&height=90&section=footer" width="100%" />
-  <sub>© 2026 <strong>0xNullPacket</strong> • Open Source & Rootless</sub>
-</div>
+<p align="center">
+  <sub><strong>0xNullPacket</strong> &nbsp;·&nbsp; Open Source &nbsp;·&nbsp; Ad-Free &nbsp;·&nbsp; Turkey</sub>
+</p>
